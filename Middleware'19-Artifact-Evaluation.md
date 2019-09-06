@@ -43,6 +43,8 @@ In ```/home/mibench```, there is a ```run.sh```, in order to run the mibench res
 
 ### Entropy Study
 
+Estimated time: 10min
+
 We believe, ideally, number of entropy bits has negligible impact on performance. We setup different number of entropy bits(2, 4, 6, 8, 10) for both Guarder and SlimGuard, we use a simple malloc/free microbenchmark to evaluate the impacts. To modify the entropy bits for each allocator, slimguard has a macro defined in ```/home/SlimGuard/include/slimguard.h:20```; guarder defines its entropy bits at ```/home/Guarder/xdefines.hh:118```. 
 
 In order to run the benchmarks, following:
