@@ -16,7 +16,7 @@ You will then get a bash shell.
 
 ### Single thread with all benchmarks
 
-Estimated time: xxx 
+Estimated time: 2 hours 
 
 In the ```/home``` directory, there is a script called ```run_parsec.sh```. simply type ```./run_parsec.sh```.
 
@@ -26,7 +26,7 @@ __Figure 8__ is obtained based on this benchmark.
 
 ### Multi-thread with selected benchmarks
 
-Estimated time: xxx 
+Estimated time: 1 hour 
 
 In the ```/home``` directory, there is a script called ```run_parsec_mt.sh```. simply type ```./run_parsec_mt.sh```. It will run a subset of parsec, and save the results to files.Each file contains __three__ columns, the first column is name of the benchmark, the second column is execution time in seconds, the third column is Maximum memory foorprints. 
 
@@ -44,7 +44,8 @@ In ```/home/mibench```, there is a ```run.sh```, in order to run the mibench res
 
 We believe, ideally, number of entropy bits has negligible impact on performance. We setup different number of entropy bits(2, 4, 6, 8, 10) for both Guarder and SlimGuard, we use a simple malloc/free microbenchmark to evaluate the impacts. To modify the entropy bits for each allocator, slimguard has a macro defined in ```/home/SlimGuard/include/slimguard.h:20```; guarder defines its entropy bits at ```/home/Guarder/xdefines.hh:118```.
 
-The results are in __slimguard.csv__ and __guarder.csv__, each should contain two columns first column is malloc time, and the second column is free time, both in CPU ticks.
+The results are in __slimguard*.csv__ and __guarder*.csv__, each should contain two columns first column is malloc time, and the second column is free time, both in CPU ticks. There is also another result file named 
+slimguard_op.txt, it contains the over-provisioning ratio on different situations.
 
 __Figure 5__  and __Table 2__ are obtained based on this benchmark.
 
