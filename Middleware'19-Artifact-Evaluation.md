@@ -54,7 +54,7 @@ cd /home/microbench/entropy_study
 ``` 
 
 The results are in __slimguard*.csv__ and __guarder*.csv__, each should contain two columns first column is malloc time, and the second column is free time, both in CPU ticks, please refer __Figure 5__ for more details. There is also another result file named 
-slimguard_op.txt, it contains the over-provisioning ratio on different situations, see __table 2__ for more details.
+__slimguard_op.txt__, it contains the over-provisioning ratio on different situations, see __table 2__ for more details.
 
 __Figure 5__  and __Table 2__ are obtained based on this benchmark.
 
