@@ -130,7 +130,7 @@ details.
 
 __Figure 5__  and __Table 2__ are obtained based on this benchmark.
 
-To reproduce __Figure 5__, run ```python3 plot.py 
+To reproduce __Figure 5__, run ```python3 plot.py```
 
 To reproduce __Table 2__, simply do ```python3 overprovisioning.py```, this
 will give you a simple table in the shell showing the table 2
