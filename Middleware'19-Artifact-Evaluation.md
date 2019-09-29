@@ -128,9 +128,9 @@ result files named __slimguard\_< iteration >\_< entropy bit >.txt__, it contain
 over-provisioning ratio on different situations, see __table 2__ for more
 details.
 
-__Figure 5__  and __Table 2__ are obtained based on this benchmark.
+__Figure 4__, __Figure 5__  and __Table 2__ are obtained based on this benchmark.
 
-To reproduce __Figure 5__, run ```python3 plot.py```
+To reproduce __Figure 4/5__, run ```python3 plot.py```
 
 To reproduce __Table 2__, simply do ```python3 overprovisioning.py```, this
 will give you a simple table in the shell showing the table 2
